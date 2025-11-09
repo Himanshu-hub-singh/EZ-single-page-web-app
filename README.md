@@ -19,7 +19,5 @@ npm install
 npm start
 ```
 
-## Notes
-- This project was generated for the user and includes basic styling to match the provided Figma reference. Replace colors/fonts with exact Figma values if desired.
-- If the API responds with CORS issues in development, consider enabling a proxy or using a dev proxy in `package.json` (not configured by default).
+
 
