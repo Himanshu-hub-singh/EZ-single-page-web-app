@@ -1,0 +1,6 @@
+:root{
+  --primary: #007bff;
+  --muted: #f2f5f7;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family: 'Poppins', Arial, sans-serif;background:var(--muted);color:#222}
